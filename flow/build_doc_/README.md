@@ -3,7 +3,7 @@
 <!-- issues -->
 ## Issues
 
-Over 7,434 files (written by `docflow export`).
+Over 7,439 files (written by `docflow export`).
 
 | Step | Issue | Severity | Files | Share | Count |
 |---|---|---|--:|--:|--:|
@@ -30,7 +30,7 @@ Over 7,434 files (written by `docflow export`).
 | role_check | `core:value_missing` | warning | 125 | 1.7% | 125 |
 | role_check | `core:page_number` | warning | 24 | 0.3% | 49 |
 | block_check | `core:block_unfinished` | info | 1,626 | 21.9% | 9,847 |
-| block_check | `core:table_review` | info | 961 | 12.9% | 1,857 |
+| block_check | `core:table_review` | info | 963 | 12.9% | 1,859 |
 | block_check | `core:lines_run_together` | info | 160 | 2.2% | 252 |
 | main_text | `core:split_disagrees` | info | 689 | 9.3% | 689 |
 | personal | `core:personal_review` | warning | 12 | 0.2% | 12 |
